@@ -1,0 +1,19 @@
+extends layout
+
+block content
+  .card
+    h2(style="margin-bottom: 0.5rem")= poll.question
+    p(style="color:#888; margin-bottom:1.5rem") 合計投票数: #{total}票
+
+    each option in poll.options
+      - const pct = total > 0 ? Math.round(option.votes / total * 100) : 0
+      div(style="margin-bottom: 1rem")
+        div(style="display:flex; justify-content:space-between; margin-bottom:0.3rem")
+          span= option.label
+          span #{option.votes}票 (#{pct}%)
+        div(style="background:#e5e7eb; border-radius:99px; height:20px; overflow:hidden")
+          div(style=`width:${pct}%; background:#4f46e5; height:100%; border-radius:99px; transition:width 0.4s;`)
+
+  a(href=`/vote/${poll.id}`) ← 投票ページへ
+  |   
+  a(href="/") 一覧に戻る

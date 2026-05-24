@@ -1,0 +1,64 @@
+[
+  {
+    "id": "1",
+    "question": "好きなプログラミング言語は？",
+    "options": [
+      {
+        "label": "JavaScript",
+        "votes": 0
+      },
+      {
+        "label": "Python",
+        "votes": 0
+      },
+      {
+        "label": "C",
+        "votes": 0
+      },
+      {
+        "label": "Rust",
+        "votes": 0
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "question": "開発環境のOSは？",
+    "options": [
+      {
+        "label": "macOS",
+        "votes": 0
+      },
+      {
+        "label": "Windows",
+        "votes": 0
+      },
+      {
+        "label": "Linux",
+        "votes": 1
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "question": "何を使っている?",
+    "options": [
+      {
+        "label": "GoogleChrome",
+        "votes": 1
+      },
+      {
+        "label": "Edge",
+        "votes": 0
+      },
+      {
+        "label": "Firefox",
+        "votes": 0
+      },
+      {
+        "label": "Safari",
+        "votes": 1
+      }
+    ]
+  }
+]

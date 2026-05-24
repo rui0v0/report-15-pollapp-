@@ -1,0 +1,18 @@
+extends layout
+
+block content
+  .card
+    h2(style="margin-bottom: 1.5rem")= poll.question
+
+    form(action=`/vote/${poll.id}` method="POST")
+      //- CSRFトークン：サーバーが発行した値をhiddenで送り返す
+      input(type="hidden" name="_csrf" value=csrfToken)
+      each option, index in poll.options
+        label(style="display:flex; align-items:center; gap:0.75rem; padding:0.75rem; margin-bottom:0.5rem; border:1px solid #e5e5e5; border-radius:8px; cursor:pointer")
+          input(type="radio" name="option" value=index required)
+          span= option.label
+
+      br
+      button.btn.btn-primary(type="submit") 投票する
+
+  a(href="/") ← 一覧に戻る

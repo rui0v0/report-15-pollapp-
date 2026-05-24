@@ -1,0 +1,16 @@
+extends layout
+
+block content
+  h2(style="margin-bottom: 1.2rem") アンケート一覧
+
+  if polls.length === 0
+    p アンケートがありません。
+
+  each poll in polls
+    .card
+      h3(style="margin-bottom: 0.5rem")= poll.question
+      p(style="color: #888; font-size: 0.9rem; margin-bottom: 1rem")
+        | 選択肢: #{poll.options.length}件
+      a.btn.btn-primary(href=`/vote/${poll.id}`) 投票する
+      |  
+      a.btn.btn-outline(href=`/result/${poll.id}`) 結果を見る
